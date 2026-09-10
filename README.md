@@ -21,9 +21,8 @@
 
 ## Blog Update 📒
 <!-- BLOG-POST-LIST:START -->
-- [LinkCard 链接卡片组件：小而精致的资源推荐块](https://blog.081531.xyz/posts/linkcard-component/)
-- [Pic 图片组件：带说明文字与灯箱缩放](https://blog.081531.xyz/posts/pic-component/)
-- [Poetry 诗词组件：更适合排版短诗与摘句](https://blog.081531.xyz/posts/poetry-component/)
-- [Tip 提示组件：一条能悬浮提示、也能点击复制的小提示](https://blog.081531.xyz/posts/tip-component/)
-- [LinkBanner 链接横幅组件：图片卡片式外链展示](https://blog.081531.xyz/posts/linkbanner-component/)
+- [自定义右键菜单：配置驱动、上下文感知，和三个隐蔽的坑](https://b.kemeow.top/posts/custom-context-menu/)
+- [引入 swpp：先定规则，再谈缓存，以及集成路上踩过的几个坑](https://b.kemeow.top/posts/swpp-cache-practice/)
+- [AI 文章摘要：从生成脚本到打字机组件的折腾记录](https://b.kemeow.top/posts/ai-article-summary/)
+- [国内外分流实践：Cloudflare + EdgeOne 双端部署的踩坑记录](https://b.kemeow.top/posts/edgeone-cloudflare-cn-routing/)
 <!-- BLOG-POST-LIST:END -->
