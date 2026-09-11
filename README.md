@@ -21,6 +21,7 @@
 
 ## Blog Update 📒
 <!-- BLOG-POST-LIST:START -->
+- [给博客动态页接 Ech0：一条代理链路和几个绕不开的坑](https://b.kemeow.top/posts/ech0-dynamic-source/)
 - [自定义右键菜单：配置驱动、上下文感知，和三个隐蔽的坑](https://b.kemeow.top/posts/custom-context-menu/)
 - [引入 swpp：先定规则，再谈缓存，以及集成路上踩过的几个坑](https://b.kemeow.top/posts/swpp-cache-practice/)
 - [AI 文章摘要：从生成脚本到打字机组件的折腾记录](https://b.kemeow.top/posts/ai-article-summary/)
